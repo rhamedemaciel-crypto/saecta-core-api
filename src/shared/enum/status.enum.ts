@@ -1,0 +1,5 @@
+export enum Status {
+  NO_APPLICABLE = 'NÃO APLICADO',
+  IN_PROGRESS = 'EM PROGRESSO',
+  COMPLETED = 'FINALIZADO',
+}

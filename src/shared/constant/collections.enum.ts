@@ -1,0 +1,15 @@
+export enum Collections {
+  CLIENT = 'client',
+  UNIT = 'unit',
+  CLASS = 'class',
+  TEST = 'test',
+  SUBJECT = 'subject',
+  SKILL = 'skill',
+  QUESTION = 'question',
+  THEMATIC_AREA = 'thematic_area',
+  SCHOOL_PERFORMANCE = 'school_performance',
+  PERSON = 'person',
+  ADMIN = 'administrator',
+  BROKER = 'broker',
+  STUDENT = 'student',
+}

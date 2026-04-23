@@ -1,0 +1,6 @@
+export enum Period {
+  MORNING = 'MATUTINO',
+  AFTERNOON = 'VESPERTINO',
+  NIGHT = 'NOTURNO',
+  ALL_DAY = 'INTEGRAL',
+}
