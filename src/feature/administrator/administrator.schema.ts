@@ -1,8 +1,9 @@
 import { Schema, SchemaFactory, Prop } from '@nestjs/mongoose';
 import { Level } from '../../shared/enum/access-level.enum';
+import { Person } from '../../shared/schema/base/person/person.schema';
 
-@Schema()
-export class Administrator {
+@Schema({ versionKey: false })
+export class Administrator extends Person {
   @Prop({ type: String, enum: Level })
   level: Level;
 }

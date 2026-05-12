@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "customers-prod-01",
+  "private_key_id": "48e2eaf256cfe895ec16cd15d45e7b9bd4a077a9",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCdYxlErRkwCaUW\nApVcd4068dmMGF8eXzOgLnL4Tmfrd2lu5ig+Bhcm9B+5Qz7AaI9UoyjU7js07zii\nG12o9RpHvRAb0788cnSvsBCmW6/kP8XkwXs7YbvPlZthbGRWrPiTMLqcxNdeUKKB\nWqyBSy7K7wLubvRBgBd2mVBIDUYN1Gl8gsw6bBodgaPJ9Vu4P4lUlliWgxHzokNO\n1VxFFvX+Ew166pk8gkG5k2cEFeW9UgvjeWDpTf0DZ2WT0K7lHyCHDsh1gsMc7LIa\nvdA4og5aD2oE26dfboAXU23tjyG+XwHKLlnSICn6jV2mt3m6fJ6n8FJPqBtXOouY\nuSg/uJ7xAgMBAAECggEAA6T4B7WF9x8Fm9Jr79+JRI8K5JEj6A0/aQJcHdfUuKUc\nxzlK6iaJgkNoAKZypG3yECfimfD5ZKrYF1HCdayq1nQz24Lg021HgYrZ8Lyqx5C2\n7Cqvq5rJT6iSiaCKBrUdxGyMN3WL2dBa2hRl3/s9CCWBJW2b26lQU42cZLzy1hsb\n/OtQ9qxkfgajLbNH/nOxuf9awtIklh6oJ4RcAuysTzsGzwt+t1RkGt+YZwWt0o62\njC56spotGUMSu0078r+M2f/bhafuRaMCCaRcBU0Be5N5miXrp/L9hcq6JjToD7t5\nNvGtZphzcTXJqX5/fM8w2hAOXdsPVSkK3aaZ2BJu6QKBgQDLF02HiOMNHdqeKHbf\nRWLNvP1Rwwn+ipVxeSgSkiKgul5DcBcsVlGXQPStENRMCTec4TfqhsL73it2UD0I\nOwAWMNzwUoO24KQJRblqVEWFjOO5XQQBrICnlEw+Iv5mJBFytvw2XPBANvxQTptl\nx8QSPfDFWteVtTAoPj7nG0cSjwKBgQDGY60PRqfRjGBOL8Fgmm0kC8aO3/27Ajzo\nL2jXQk1rXFW3D8xEphZx/VZ19O3vu/XPRmJXICfdI9sIBGqndGloUW06z2Ezjrom\nkSLINAk31+r50biaeYok2o5Wggl4p8Or1Qqk0UfccCzQb6mAXY6x6inp5uQdYaY3\nyfEi9s/2fwKBgA4Kf2a2dRQsEzhKDeXj0y/sOAtWE7PQewKMYNPf3JsGJ4w8DK4Z\nDa0KZaAtgK/9FyY2f/or9QEa3CBi7cVK5vehyzSmT8rt/wlRE7+hMelI01m2b5d6\nCK8NVrQZEUOYjMhElG1hwY5+/rTCqoW/6PNl6uaKIEuOalTt8MVjomdLAoGBAKMd\n/4QI5yDvV5vRviDsuAIkQHznBJtHisapfH1JAZjdkYhzz9M98ESHNRjFawFrPP/Q\n8jiKstwriAL+hqbqm2RvVu0858HZf4sIWF3eExo8SPJhEnTIq+IDZXcRcjInVkYp\nY5gCjyBbhy1WMjreMd5tF0s/UZ4q1N0YCFFkN7eHAoGAOvmBRSDICHnTVotRcJay\nsQtvW+S2RmAGZC/q7xDcXanHpTqdSXflCg6CmJXfspWMZjSih6BMExyOop0P0Qzb\nDjPyqe3CBiKAj1VJpU6Z4VAakB9UUih4f5xheW0qXhbDaTIvGH/8wYrIsBicMAbC\noIJxTMN+hfi2Otf9/UrOvaY=\n-----END PRIVATE KEY-----\n",
+  "client_email": "sa-cloud-storage@customers-prod-01.iam.gserviceaccount.com",
+  "client_id": "106724944904882224369",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/sa-cloud-storage%40customers-prod-01.iam.gserviceaccount.com"
+}

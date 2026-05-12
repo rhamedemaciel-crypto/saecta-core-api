@@ -5,7 +5,6 @@ import { Subject } from '../subject/subject.schema';
 
 @Schema({ versionKey: false })
 export class Skill {
-  @Prop()
   _id: Types.ObjectId;
 
   @Prop({ unique: true })

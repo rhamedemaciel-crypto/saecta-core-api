@@ -8,7 +8,6 @@ import { TypeClient } from '../../shared/enum/type-client.enum';
 
 @Schema({ versionKey: false })
 export class Client {
-  @Prop()
   _id: Types.ObjectId;
 
   @Prop({ unique: true })

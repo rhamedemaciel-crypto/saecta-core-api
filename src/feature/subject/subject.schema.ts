@@ -4,7 +4,6 @@ import { Modality } from '../../shared/enum/modality.enum';
 
 @Schema({ versionKey: false })
 export class Subject {
-  @Prop()
   _id: Types.ObjectId;
 
   @Prop()

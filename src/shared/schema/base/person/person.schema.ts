@@ -1,17 +1,17 @@
 import { Schema, SchemaFactory, Prop } from '@nestjs/mongoose';
-import { Administrator } from '../../../../feature/administrator/administrator.schema';
-import { Broker } from '../../../../feature/broker/broker.schema';
-import { Student } from '../../../../feature/student/student.schema';
+import { Types } from 'mongoose';
 
 @Schema({ discriminatorKey: 'type', versionKey: false })
 export class Person {
+  _id: Types.ObjectId;
+
   @Prop()
   image: string;
 
   @Prop()
   email: string;
 
-  @Prop()
+  @Prop({ unique: true })
   code: string;
 
   @Prop()
@@ -19,9 +19,6 @@ export class Person {
 
   @Prop()
   password: string;
-
-  @Prop({ type: String, enum: [Administrator.name, Broker.name, Student.name] })
-  type: string;
 }
 
 export const PersonSchema = SchemaFactory.createForClass(Person);
